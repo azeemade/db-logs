@@ -1,0 +1,14 @@
+/vendor
+/node_modules
+.env
+.DS_Store
+.idea
+.vscode
+composer.lock
+phpunit.xml
+architecture.md
+walkthrough.md
+playground
+local_testing.md
+model_implementation_plan.md
+implementation_plan.md

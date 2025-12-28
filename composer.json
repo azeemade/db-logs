@@ -1,0 +1,49 @@
+{
+  "name": "azeemade/db-logs",
+  "description": "A Laravel package to log request and response information in a database.",
+  "type": "library",
+  "license": "MIT",
+  "version": "0.0.1",
+  "autoload": {
+    "psr-4": {
+      "Azeemade\\DbLogs\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Azeemade\\DbLogs\\Tests\\": "tests/"
+    }
+  },
+  "authors": [
+    {
+      "name": "azeem",
+      "email": "adenugaazeem@outlook.com"
+    }
+  ],
+  "require": {
+    "php": "^8.1",
+    "illuminate/support": "^10.0|^11.0|^12.0",
+    "illuminate/database": "^10.0|^11.0|^12.0",
+    "illuminate/http": "^10.0|^11.0|^12.0"
+  },
+  "require-dev": {
+    "orchestra/testbench": "^8.0|^9.0",
+    "pestphp/pest": "^2.0",
+    "pestphp/pest-plugin-laravel": "^2.0"
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "Azeemade\\DbLogs\\Providers\\DbLogsServiceProvider"
+      ]
+    }
+  },
+  "config": {
+    "sort-packages": true,
+    "allow-plugins": {
+      "pestphp/pest-plugin": true
+    }
+  },
+  "minimum-stability": "dev",
+  "prefer-stable": true
+}
